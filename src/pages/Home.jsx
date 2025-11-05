@@ -4,6 +4,9 @@ import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { AboutSection } from "@/components/AboutSection";
 import { ContactSection } from "@/components/ContactSection";
+import { SkillsSection } from "../components/SkillsSection";
+import { ProjectsSection } from "../components/ProjectsSection";
+
 
 export const Home = () => {
   return (
@@ -16,9 +19,11 @@ export const Home = () => {
       <Navbar />
       {/* Main Content */}
       <main>
-        <HeroSection />
+        {/* <HeroSection />
         <AboutSection />
-        <ContactSection />
+        <SkillsSection /> */}
+        <ProjectsSection />
+        {/* <ContactSection /> */}
       </main>
 
       {/* Footer */}

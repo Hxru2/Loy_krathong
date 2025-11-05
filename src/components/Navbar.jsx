@@ -3,11 +3,11 @@ import { X, Menu } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const navItems = [
-  { name: "Home", href: "#" },
-  { name: "About", href: "#about" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
-  { name: "Contact", href: "#contact" },
+  // { name: "Home", href: "#" },
+  // { name: "About", href: "#about" },
+  // { name: "Skills", href: "#skills" },
+  // { name: "Projects", href: "#projects" },
+  // { name: "Contact", href: "#contact" },
 ];
 
 export const Navbar = () => {
@@ -35,7 +35,7 @@ export const Navbar = () => {
           href="#hero"
         >
           <span className="relative z-10">
-            <span className="text-glow text-foreground">logo</span>
+            <span className="text-glow text-foreground">🌻</span>
           </span>
         </a>
         {/* desktop nav */}
